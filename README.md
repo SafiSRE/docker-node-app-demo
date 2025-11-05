@@ -42,7 +42,7 @@ The app listens on port 3000 by default (adjust in env or Dockerfile).
 
 In Docker (example):
 ```
-docker build -t node-app:test .
+docker build -t node-demo:latest .
 docker run --name node-demo -p 3000:3000 -d node-demo:latest
 ```
 
